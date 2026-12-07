@@ -8,6 +8,10 @@ Aplikacja umożliwia użytkownikom przeglądanie katalogu dostępnych zwierząt,
 
 Dodatkowo system posiada funkcje przeznaczone dla wolontariuszy, takie jak przeglądanie dostępnych terminów spacerów i zapisywanie się na wybrane terminy.
 
+## Cel projektu
+
+Celem projektu jest stworzenie funkcjonalnej i przejrzystej aplikacji, która ułatwi znalezienie domu dla zwierząt, usprawni proces adopcyjny oraz pomoże w organizacji pracy schroniska i wolontariuszy.
+
 ## Funkcjonalności aplikacji
 
 - **Katalog zwierząt** – przeglądanie zwierząt dostępnych do adopcji wraz ze zdjęciami, opisami i podstawowymi informacjami.
@@ -112,6 +116,4 @@ Krótki opis folderów:
 - Karta zwierzęcia łączy w jednej odpowiedzi API dane z kilku tabel (zdrowie, historia, zdjęcia).
 - Możliwość filtrowania i wyszukiwania zwierząt według wybranych kategorii.
 
-## Cel projektu
 
-Celem projektu jest stworzenie funkcjonalnej i przejrzystej aplikacji, która ułatwi znalezienie domu dla zwierząt, usprawni proces adopcyjny oraz pomoże w organizacji pracy schroniska i wolontariuszy.
